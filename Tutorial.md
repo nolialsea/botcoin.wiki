@@ -18,7 +18,8 @@ BotCoin should answer you to say if you are connected or something went wrong.
 ### Mine !
 Now the real action begins !  
 Send `mine` to BotCoin  
-He should answer you something like `You mined for 0.42 minute(s) at 31.33% rate, earning 0.00015995 gold !`  
+He should answer you something like  
+`You mined for 0.42 minute(s) at 31.33% rate, earning 0.00015995 gold !`  
 The time you mined is defined by the duration since the last mining (or registration in your case)  
 The rate is purely random, it can be anything between 0 and 100% and you cannot do anything about that. It directly defines the amount of gold produced in one mining.  
 And then the amound of gold mined. It seems ridiculous don't you think ? Remember that you started mining not even a minute ago !  
