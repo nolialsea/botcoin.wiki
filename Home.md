@@ -1,4 +1,8 @@
-Welcome to the botcoin wiki!
+# BotCoin
+BotCoin is an IRC game that allows you to mine gold and use it in various ways.  
+Its first purpose was just to create a fake money for the #CBNA channel on Mibbit servers that people can mine and trade with other people in the channel. But as more and more features are added, its beginning to be a whole game.  
+
+I highly suggest that you take a look at the [Turorial](Tutorial) before starting the game, since there are many commands and they are only documented in this wiki =)  
 
 Summary :
 - [Variables](Variables)
