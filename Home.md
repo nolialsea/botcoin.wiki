@@ -1,4 +1,4 @@
 Welcome to the botcoin wiki!
 
 Summary :
-- [Variables](variables)
+- [Variables](Variables)
