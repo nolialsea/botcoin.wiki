@@ -11,3 +11,4 @@ level (or lvl) |  | Shows your level
 train |  | Gives levels, count as mining, but does not give gold
 delta |  | Shows the number of minutes since the last mining
 gold |  | Shows your amount of gold
+randomize | investment | Give `investment` gold, receive `investment*random()*2`
