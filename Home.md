@@ -5,6 +5,8 @@ Its first purpose was just to create a fake money for the #CBNA channel on Mibbi
 I highly suggest that you take a look at the [Turorial](Tutorial) before starting the game, since there are many commands and they are only documented in this wiki =)  
 
 Summary :
+- [Tutorial](Tutorial)
+- [Commands](Commands)
 - [Variables](Variables)
 - [Current features](Current_features)
 - [Currently in development](Currently_in_development)
