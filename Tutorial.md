@@ -30,3 +30,6 @@ To create a new pickaxe, type :
 `create 0.00015 Pickaxe of Destiny`  
 This will create a pickaxe named "Pickaxe of Destiny" that will have a power and max durability of `investment` (`0.00015` here) multiplied by the current power and durability ratio (see [Variables](Variables)), finally multiplied by a random number between 0 and 1. It means that an investment of 1 can result in a pickaxe with 1 power and 1 max durability, but you can have zero for both too.  
 Don't be afraid if all of this is still confusing, you don't even have to understand all of that, you just have to understand that it has X% of your investment, where X can be 0 to 100% (or above for some [variables](Variables))
+
+Your new pickaxe will be used each time you type the `mine` command to earn more gold.
+
