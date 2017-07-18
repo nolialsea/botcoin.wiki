@@ -24,4 +24,9 @@ The time you mined is defined by the duration since the last mining (or registra
 The rate is purely random, it can be anything between 0 and 100% and you cannot do anything about that. It directly defines the amount of gold produced in one mining.  
 And then the amound of gold mined. It seems ridiculous don't you think ? Remember that you started mining not even a minute ago !  
 
-
+### Pickaxes !
+They allow to mine more gold, but you have to repair them frequently at a small fee, otherwise they will finally break.  
+To create a new pickaxe, type :  
+`create 0.00015 Pickaxe of Destiny`  
+This will create a pickaxe named "Pickaxe of Destiny" that will have a power and max durability of `investment` (`0.00015` here) multiplied by the current power and durability ratio (see (Variables)[Variables]), finally multiplied by a random number between 0 and 1. It means that an investment of 1 can result in a pickaxe with 1 power and 1 max durability, but you can have zero for both too.  
+Don't be afraid if all of this is still confusing, you don't even have to understand all of that, you just have to understand that it has X% of your investment, where X can be 0 to 100% (or above for some (variables)[Variables])
