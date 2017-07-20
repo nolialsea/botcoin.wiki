@@ -36,6 +36,7 @@ So `gamble 0.1 10` will give you 1 gold 1/10 times, the 9/10 others you will los
 ### Pets !
 You can tame animals, name them, feed and take care of them.  
 To tame an animal, you first have to search for one (`search animal` ?)  
+In rare conditions, you will also find animals when mining, they will often be starving and afraid, so they will be easier to tame.  
 When you find an animal, you see what type of animal it is, its wildness (how hard it is to tame it) and it's level (how expensive it is to tame it).  
 To tame the animal, you have to offer them gold (what else ?). How much gold you have to offer them depends on its type and level, and the chance to tame it at each try depends on the wildness.
 If you find one you can then try to tame it (`tame animalId` ?), you have to have enough gold otherwise it will fail.  
