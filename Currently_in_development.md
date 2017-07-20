@@ -2,7 +2,7 @@
 Command : `recycle`  
 You can recycle a pickaxe to salvage `random()*totalInvestment*(durability/maxDurability)` gold out of it.  
 Recycling a used pickaxe is a good way of getting rid of a pickaxe that has bad stats/investment ratio, as it can allow you to use it a little, then get a portion of your investment back.  
-
+Recycling an olg pickaxe, no matter how good is it, is always a good idea when you want to create a new one.
 
 ### PvP/PvE events
 Zombies attack, general melee, arena, duels, you can go wild on this one  
