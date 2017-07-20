@@ -72,3 +72,8 @@ Shows the time since the last mining. Use this to be sure you won't break your p
 ### Show gold
 Command : `gold`  
 Simply shows you how much gold you have.
+
+### Randomize
+Command : `randomize INVESTMENT`  
+Lose `INVESTMENT` gold, receive `INVESTMENT*random()*2` gold  
+`INVESTMENT` should be a positive floating number, so `0.42`, `42` and `.42` have a correct format  
