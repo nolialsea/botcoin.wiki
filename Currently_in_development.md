@@ -5,7 +5,7 @@ You can recycle a pickaxe to salvage `random()*totalInvestment*(durability/maxDu
 ### PvP/PvE events
 Zombies attack, general melee, arena, duels, you can go wild on this one  
 Events can be pretty much everything involving several players  
-For now, only two events, one PvP and one PvE =)  
+For now, only two events, one PvP and one PvE  
 - [PvE] Army of the dead  
 Random PvE event that sends a message in the channel to warn players that, during X minutes, they can use the `kill zombies` command **once** to fight with their pickaxes (only pickaxes damages count, you do not want to fight zombies with bare hands).  
 At the end of the event, all players that participated are recompensed with gold, proportional to the total damage they did (`totalDamage/nbPlayergold` gold).
