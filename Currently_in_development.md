@@ -1,3 +1,7 @@
+### Recycle pickaxe
+Command : `recycle`  
+You can recycle a pickaxe to salvage `random()*totalInvestment*(durability/maxDurability)` gold out of it.  
+
 ### PvP/PvE events
 Zombies attack, general melee, arena, duels, you can go wild on this one  
 Events can be pretty much everything involving several players  
