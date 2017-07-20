@@ -41,4 +41,9 @@ When you find an animal, you see what type of animal it is, its wildness (how ha
 To tame the animal, you have to offer them gold (what else ?). How much gold you have to offer them depends on its type and level, and the chance to tame it at each try depends on the wildness.
 If you find one you can then try to tame it (`tame animalId` command ?), you have to have enough gold otherwise it will fail.  
 If you are successful, the animal becomes your pet, and you can then name it.  
-Your pets all have characteristics used for POKE... Pets battle.
+
+#### Characteristics
+Name | Description
+:-- | :--
+STR | 
+DEF | 
